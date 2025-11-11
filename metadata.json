@@ -1,0 +1,5 @@
+{
+  "name": "AI Advertorial Assistant",
+  "description": "An application that analyzes a website and product category to suggest 10 advertorial titles, and then generates a 1000-word article for a selected title using Gemini.",
+  "requestFramePermissions": []
+}
